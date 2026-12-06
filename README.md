@@ -35,3 +35,15 @@ Then open the local Vite URL printed in the terminal (typically `http://localhos
 ```bash
 npm run build
 ```
+
+## Testing
+
+- `npm test` — runs 7 automated checks for image and AI-response validation.
+- `npm run build` — builds the production app.
+
+### Build
+- `npm run build` — passed.
+
+### Manual checks
+- Submitted a photo to the deployed app — passed.
+- Confirmed the analysis displays its category, severity, confidence, and recommended actions.
